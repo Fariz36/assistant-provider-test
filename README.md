@@ -38,13 +38,13 @@ POST /ingest
 The frontend-to-backend auth token is hardcoded for testing:
 
 ```text
-this-is-test-api-token
+<auth_secret>
 ```
 
 Send it as:
 
 ```text
-Authorization: Bearer this-is-test-api-token
+Authorization: Bearer <auth_secret>
 ```
 
 ## Register In KalbeGPT Admin
@@ -68,7 +68,7 @@ Auth Secret Ref: TEST_GEMINI_BACKEND_TOKEN
 Set this env var in the KalbeGPT frontend/backend runtime:
 
 ```text
-TEST_GEMINI_BACKEND_TOKEN=this-is-test-api-token
+TEST_GEMINI_BACKEND_TOKEN=<auth_secret> (matching the one hard-coded in the assistant)
 ```
 
 ## Chat Contract
